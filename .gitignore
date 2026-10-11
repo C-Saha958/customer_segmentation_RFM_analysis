@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Environment variables
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Temporary files
+*.log
+*.tmp
+
+# Data
+Data/raw_data/
+Data/cleaned_data/
+
+# sql_output
+sql_output/
+
+# Editor settings
+.vscode/
